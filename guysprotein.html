@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GUYSPROTEIN.COM - Extreme Gains & 90s Vibes!</title>
+    <!-- Retro 90s Fonts from Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Press+Start+2P&family=VT323&display=swap" rel="stylesheet">
+    
+    <style>
+        :root {
+            --bg-purple: #1a0033;
+            --neon-pink: #ff00ff;
+            --neon-cyan: #00ffff;
+            --neon-yellow: #ffff00;
+            --neon-green: #39ff14;
+            --win-gray: #c0c0c0;
+            --win-dark: #808080;
+            --win-light: #ffffff;
+        }
+
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: var(--bg-purple);
+            /* 90s CSS Starfield & Memphis Grid Pattern */
+            background-image: 
+                radial-gradient(var(--neon-cyan) 1px, transparent 1px),
+                radial-gradient(var(--neon-pink) 1px, var(--bg-purple) 1px);
+            background-size: 40px 40px;
+            background-position: 0 0, 20px 20px;
+            color: #ffffff;
+            font-family: 'VT323', monospace;
+            font-size: 1.3rem;
+            margin: 0;
+            padding: 20px;
+            line-height: 1.4;
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        /* 90s Marquee Banner */
+        .marquee-box {
+            background: #000;
+            border: 3px dashed var(--neon-yellow);
+            color: var(--neon-green);
+            font-family: 'Press Start 2P', cursive;
+            font-size: 0.75rem;
+            padding: 10px;
+            margin-bottom: 20px;
+            overflow: hidden;
+            white-space: nowrap;
+        }
+
+        .marquee-text {
+            display: inline-block;
+            padding-left: 100%;
+            animation: marquee 18s linear infinite;
+        }
+
+        @keyframes marquee {
+            0%   { transform: translate(0, 0); }
+            100% { transform: translate(-100%, 0); }
+        }
+
+        /* Header / Hero */
+        header {
+            text-align: center;
+            background: linear-gradient(45deg, #ff00cc, #333399);
+            border: 5px ridge var(--neon-cyan);
+            padding: 30px 20px;
+            margin-bottom: 30px;
+            box-shadow: 10px 10px 0px var(--neon-pink);
+        }
+
+        h1 {
+            font-family: 'Bangers', cursive;
+            font-size: 4.5rem;
+            letter-spacing: 4px;
+            margin: 0;
+            color: var(--neon-yellow);
+            text-shadow: 4px 4px 0px #000, -2px -2px 0px var(--neon-pink);
+            transform: rotate(-2deg);
+        }
+
+        .tagline {
+            font-family: 'Press Start 2P', cursive;
+            font-size: 0.85rem;
+            color: #fff;
+            background: #000;
+            display: inline-block;
+            padding: 8px 15px;
+            margin-top: 15px;
+            border: 2px solid var(--neon-green);
+        }
+
+        /* Classic Windows 95 Window Style for Sections */
+        .win95-window {
+            background: var(--win-gray);
+            border-top: 4px solid var(--win-light);
+            border-left: 4px solid var(--win-light);
+            border-right: 4px solid #000;
+            border-bottom: 4px solid #000;
+            margin-bottom: 35px;
+            color: #000;
+            box-shadow: 8px 8px 0px rgba(0, 0, 0, 0.7);
+        }
+
+        .win95-title-bar {
+            background: linear-gradient(90deg, #000080, #1084d0);
+            color: #fff;
+            font-family: 'Press Start 2P', cursive;
+            font-size: 0.85rem;
+            padding: 8px 12px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .win95-controls span {
+            background: var(--win-gray);
+            color: #000;
+            border-top: 2px solid var(--win-light);
+            border-left: 2px solid var(--win-light);
+            border-right: 2px solid #000;
+            border-bottom: 2px solid #000;
+            padding: 1px 6px;
+            font-size: 0.7rem;
+            margin-left: 3px;
+            display: inline-block;
+        }
+
+        .win95-content {
+            padding: 20px;
+        }
+
+        /* Section 1: Social Media Links */
+        .social-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+
+        .retro-btn {
+            font-family: 'Press Start 2P', cursive;
+            font-size: 0.8rem;
+            text-decoration: none;
+            color: #000;
+            background: var(--neon-yellow);
+            padding: 15px 20px;
+            border-top: 4px solid #fff;
+            border-left: 4px solid #fff;
+            border-right: 4px solid #000;
+            border-bottom: 4px solid #000;
+            transition: transform 0.1s;
+            display: inline-block;
+            text-align: center;
+        }
+
+        .retro-btn:hover {
+            background: var(--neon-green);
+            transform: scale(1.05);
+            cursor: pointer;
+        }
+
+        .retro-btn:active {
+            border-top: 4px solid #000;
+            border-left: 4px solid #000;
+            border-right: 4px solid #fff;
+            border-bottom: 4px solid #fff;
+        }
+
+        .btn-ig { background: #ff66cc; color: #fff; text-shadow: 2px 2px #000; }
+        .btn-tt { background: #00ffff; color: #000; }
+        .btn-yt { background: #ff3333; color: #fff; text-shadow: 2px 2px #000; }
+        .btn-x  { background: #ffff00; color: #000; }
+
+        /* Section 2: Top Proteins (Affiliate Links) */
+        .protein-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .protein-card {
+            background: #fff;
+            border: 3px solid #000;
+            padding: 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            position: relative;
+        }
+
+        .badge-top {
+            position: absolute;
+            top: -12px;
+            right: -10px;
+            background: var(--neon-pink);
+            color: #fff;
+            font-family: 'Press Start 2P', cursive;
+            font-size: 0.6rem;
+            padding: 5px 8px;
+            border: 2px solid #000;
+            transform: rotate(5deg);
+        }
+
+        .protein-card h3 {
+            font-family: 'Bangers', cursive;
+            font-size: 1.8rem;
+            letter-spacing: 1px;
+            margin: 5px 0;
+            color: #000080;
+        }
+
+        .protein-flavor {
+            background: #000;
+            color: var(--neon-cyan);
+            padding: 3px 8px;
+            font-size: 1rem;
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        .affiliate-btn {
+            display: block;
+            text-align: center;
+            background: var(--neon-green);
+            color: #000;
+            font-family: 'Press Start 2P', cursive;
+            font-size: 0.7rem;
+            padding: 12px;
+            text-decoration: none;
+            border: 3px solid #000;
+            margin-top: 15px;
+            box-shadow: 4px 4px 0px #000;
+        }
+
+        .affiliate-btn:hover {
+            background: var(--neon-yellow);
+            transform: translate(-2px, -2px);
+            box-shadow: 6px 6px 0px #000;
+        }
+
+        .disclosure {
+            font-size: 0.95rem;
+            color: #333;
+            margin-top: 15px;
+            font-style: italic;
+        }
+
+        /* Section 3: Blog / Giveaways & Announcements */
+        .blog-post {
+            background: #fff;
+            border: 3px inset var(--win-dark);
+            padding: 15px;
+            margin-bottom: 15px;
+        }
+
+        .blog-post:last-child {
+            margin-bottom: 0;
+        }
+
+        .post-meta {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 2px dashed #000;
+            padding-bottom: 5px;
+            margin-bottom: 10px;
+        }
+
+        .post-date {
+            font-family: 'Press Start 2P', cursive;
+            font-size: 0.65rem;
+            color: #666;
+        }
+
+        .tag-giveaway {
+            background: #ff0000;
+            color: #ffff00;
+            font-family: 'Press Start 2P', cursive;
+            font-size: 0.65rem;
+            padding: 4px 8px;
+            animation: blinker 1s linear infinite;
+        }
+
+        .tag-news {
+            background: #000080;
+            color: #00ffff;
+            font-family: 'Press Start 2P', cursive;
+            font-size: 0.65rem;
+            padding: 4px 8px;
+        }
+
+        @keyframes blinker {
+            50% { opacity: 0.3; }
+        }
+
+        .blog-post h3 {
+            margin: 0 0 8px 0;
+            font-size: 1.6rem;
+            color: #000;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: #000;
+            border: 4px double var(--neon-pink);
+        }
+
+        .hit-counter {
+            display: inline-block;
+            background: #111;
+            border: 2px solid #555;
+            padding: 5px 15px;
+            font-family: 'Press Start 2P', cursive;
+            color: var(--neon-green);
+            font-size: 0.9rem;
+            margin: 10px 0;
+        }
+
+        .badges {
+            margin-top: 15px;
+            font-size: 0.9rem;
+            color: var(--neon-cyan);
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 3rem; }
+            .retro-btn { width: 100%; }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <!-- Top Scrolling Marquee -->
+    <div class="marquee-box">
+        <div class="marquee-text">
+            *** WELCOME TO GUYSPROTEIN.COM *** THE #1 SPOT FOR MAX GAINS, TUB REVIEWS, AND MONTHLY GIVEAWAYS! *** CHECK OUT THIS MONTH'S FREE TUB GIVEAWAY BELOW! ***
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+        <h1>GUYSPROTEIN.COM</h1>
+        <div class="tagline">NO FLUFF. JUST SCOOPS &amp; 90s VIBES.</div>
+    </header>
+
+    <!-- SECTION 1: SOCIAL MEDIA ACCOUNTS -->
+    <section class="win95-window">
+        <div class="win95-title-bar">
+            <span>C:\GUYSPROTEIN\SOCIALS.EXE</span>
+            <div class="win95-controls"><span>_</span><span>□</span><span>X</span></div>
+        </div>
+        <div class="win95-content">
+            <p style="margin-top:0;"><strong>CONNECT WITH ME ON THE INFORMATION SUPERHIGHWAY:</strong></p>
+            <div class="social-grid">
+                <!-- Replace # with your actual profile URLs -->
+                <a href="https://instagram.com" target="_blank" class="retro-btn btn-ig">📸 INSTAGRAM</a>
+                <a href="https://tiktok.com" target="_blank" class="retro-btn btn-tt">🎵 TIKTOK</a>
+                <a href="https://youtube.com" target="_blank" class="retro-btn btn-yt">📺 YOUTUBE</a>
+                <a href="https://x.com" target="_blank" class="retro-btn btn-x">🐦 X / TWITTER</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 2: TOP PERSONAL CHOICE PROTEINS -->
+    <section class="win95-window">
+        <div class="win95-title-bar">
+            <span>C:\GUYSPROTEIN\MY_STASH.DIR</span>
+            <div class="win95-controls"><span>_</span><span>□</span><span>X</span></div>
+        </div>
+        <div class="win95-content">
+            <p style="margin-top:0;"><strong>GUY'S PERSONAL TOP PICKS (TESTED &amp; APPROVED):</strong></p>
+            
+            <div class="protein-grid">
+                
+                <!-- Protein Card 1 -->
+                <div class="protein-card">
+                    <div class="badge-top">#1 OVERALL</div>
+                    <div>
+                        <h3>Dymatize ISO100</h3>
+                        <span class="protein-flavor">Flavor: Fruity Pebbles</span>
+                        <p>25g hydrolyzed whey isolate. Mixes instantly in cold water with zero clumps and tastes like straight Saturday morning cartoons.</p>
+                    </div>
+                    <!-- Replace href with your affiliate link -->
+                    <a href="https://amzn.to/YOUR-LINK-1" target="_blank" rel="nofollow sponsored" class="affiliate-btn">GET IT HERE &gt;&gt;</a>
+                </div>
+
+                <!-- Protein Card 2 -->
+                <div class="protein-card">
+                    <div class="badge-top">BEST VALUE</div>
+                    <div>
+                        <h3>Optimum Nutrition Gold Standard</h3>
+                        <span class="protein-flavor">Flavor: Extreme Milk Chocolate</span>
+                        <p>The undisputed heavyweight champ. 24g protein, easy on the stomach, and works great mixed into morning oatmeal.</p>
+                    </div>
+                    <!-- Replace href with your affiliate link -->
+                    <a href="https://amzn.to/YOUR-LINK-2" target="_blank" rel="nofollow sponsored" class="affiliate-btn">GET IT HERE &gt;&gt;</a>
+                </div>
+
+                <!-- Protein Card 3 -->
+                <div class="protein-card">
+                    <div class="badge-top">BEST CLEAR</div>
+                    <div>
+                        <h3>Seeq Clear Whey Isolate</h3>
+                        <span class="protein-flavor">Flavor: Blue Razz Freeze</span>
+                        <p>Tired of heavy milkshake textures? This hits like a 90s slushie. 22g protein and super refreshing after a heavy lift.</p>
+                    </div>
+                    <!-- Replace href with your affiliate link -->
+                    <a href="https://amzn.to/YOUR-LINK-3" target="_blank" rel="nofollow sponsored" class="affiliate-btn">GET IT HERE &gt;&gt;</a>
+                </div>
+
+            </div>
+
+            <div class="disclosure">
+                *Heads up: Some links above are affiliate links. If you grab a tub through them, I earn a small commission at zero extra cost to you—which funds more protein reviews and giveaways!
+            </div>
+        </div>
+    </section>
+
+    <!-- SECTION 3: BLOG / GIVEAWAYS & ANNOUNCEMENTS -->
+    <section class="win95-window">
+        <div class="win95-title-bar">
+            <span>C:\GUYSPROTEIN\NEWS_AND_GIVEAWAYS.TXT</span>
+            <div class="win95-controls"><span>_</span><span>□</span><span>X</span></div>
+        </div>
+        <div class="win95-content">
+            
+            <!-- COPY & PASTE THIS BLOCK TO ADD A NEW BLOG POST -->
+            <article class="blog-post">
+                <div class="post-meta">
+                    <span class="tag-giveaway">🔥 ACTIVE GIVEAWAY!</span>
+                    <span class="post-date">DATE: 12/14/2026</span>
+                </div>
+                <h3>DECEMBER TUB GIVEAWAY: WIN A FREE 5LB TUB!</h3>
+                <p>To celebrate launching the new site, I'm giving away one 5lb tub of your choice from my top picks list! To enter: follow me on Instagram, like the pinned giveaway post, and tag a gym buddy in the comments. Winner announced live on Dec 28th!</p>
+            </article>
+            <!-- END BLOG POST BLOCK -->
+
+            <!-- Older Post Example -->
+            <article class="blog-post">
+                <div class="post-meta">
+                    <span class="tag-news">📢 ANNOUNCEMENT</span>
+                    <span class="post-date">DATE: 12/01/2026</span>
+                </div>
+                <h3>WELCOME TO THE NEW GUYSPROTEIN.COM!</h3>
+                <p>The new home base is officially live! Bookmark this page—I'll be dropping honest protein reviews, flavor tier lists, and monthly supplement giveaways right here.</p>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Retro Footer -->
+    <footer>
+        <div>YOU ARE VISITOR NUMBER:</div>
+        <div class="hit-counter">004,815</div>
+        <div class="badges">
+            [ BEST VIEWED IN NETSCAPE NAVIGATOR 4.0 AT 800x600 ] <br>
+            © 2026 GUYSPROTEIN.COM - ALL RIGHTS RESERVED
+        </div>
+    </footer>
+
+</div>
+
+</body>
+</html>
